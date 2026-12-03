@@ -1,0 +1,6 @@
+{
+  "name": "คลังคำสั่ง Linux — ShellKit",
+  "description": "แอปรวมคำสั่ง Linux ที่ค้นหาได้รวดเร็ว แยกตามหมวดหมู่ พร้อมปรับแต่งพารามิเตอร์และคัดลอกไปใช้งานได้ทันที",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
